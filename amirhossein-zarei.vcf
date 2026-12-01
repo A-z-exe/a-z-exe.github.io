@@ -6,6 +6,8 @@ NICKNAME:A-z-exe
 TITLE:Security Researcher
 URL:https://a-z-exe.github.io/
 X-SOCIALPROFILE;TYPE=github:https://github.com/A-z-exe
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/amirhossein-zarei-7a401385
+X-SOCIALPROFILE;TYPE=telegram:https://t.me/A_z_exe
 ADR;TYPE=WORK:;;;Iran;;;Iran
 NOTE:Author of BBT OS for Kali Linux. Open-source security tooling.
 END:VCARD
