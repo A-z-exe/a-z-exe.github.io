@@ -66,7 +66,7 @@
       },
       "sameAs": [
         "https://github.com/A-z-exe",
-        "https://t.me/A_z_exe",
+        "https://t.me/A_Z_exe",
         "https://instagram.com/A_Z_exe",
         "https://www.linkedin.com/in/amirhossein-zarei-7a401385"
       ]
@@ -272,6 +272,10 @@
   .card:hover { border-color: var(--accent); transform: translateY(-2px); text-decoration: none; }
   .card h3 { margin: 0; font-size: 1.02rem; letter-spacing: -.01em; display: flex; align-items: center; gap: 8px; }
   .card h3::after { content: "\2197"; color: var(--muted); font-size: .85rem; }
+  .cat { font-family: var(--mono); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 28px 0 0; }
+  .card.private { border-style: dashed; }
+  .card.private:hover { border-color: var(--line); transform: none; }
+  .card.private h3::after { content: "\1F512"; }
   .card p { margin: 0; font-size: .92rem; color: var(--muted); line-height: 1.55; }
   .meta { margin-top: auto; padding-top: 10px; display: flex; gap: 10px; flex-wrap: wrap; font-family: var(--mono); font-size: 11.5px; color: var(--muted); }
   .meta span { border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; }
@@ -398,18 +402,31 @@
     </section>
 
     <section id="projects" aria-labelledby="projects-h">
-      <p class="kicker">Selected work</p>
+      <p class="kicker">All repositories</p>
       <h2 id="projects-h">Projects</h2>
+      <p class="note">All 13 repositories, grouped by area and ordered by importance. 🔒 marks private projects — source or demo on request.</p>
+
+      <h3 class="cat">VPN, Security &amp; Networking</h3>
       <div class="grid">
         <a class="card" href="https://github.com/A-z-exe/SchnellVPN">
           <h3>SchnellVPN</h3>
-          <p>Flagship Android VPN client on Xray, built with Kotlin and Jetpack Compose: VLESS, VMess, Trojan and Shadowsocks, with split tunneling, per-app auto-connect, hotspot sharing and real data-flow checks.</p>
-          <div class="meta"><span class="hot">Kotlin</span><span>Jetpack Compose</span><span>Xray</span><span>Android</span></div>
+          <p>Flagship Xray-core VPN client for Android, Windows and Linux — Kotlin and Jetpack Compose on Android, Python/PySide6 on desktop: VLESS, VMess, Trojan and Shadowsocks, with split tunneling, per-app auto-connect, hotspot sharing and real data-flow checks.</p>
+          <div class="meta"><span class="hot">Kotlin</span><span>Jetpack Compose</span><span>Xray</span><span>Python</span></div>
         </a>
+        <div class="card private">
+          <h3>itsentry — Sentinel</h3>
+          <p>Private enterprise security platform: EDR + SIEM + Honeypot for small and mid-sized networks — Python agents, FastAPI/PostgreSQL/Redis backend, React dashboard (RTL) and a Telegram alert engine. Source or demo on request.</p>
+          <div class="meta"><span class="hot">Private</span><span>Python</span><span>FastAPI</span><span>React</span></div>
+        </div>
         <a class="card" href="https://github.com/A-z-exe/bbt-os">
           <h3>BBT OS</h3>
           <p>Installable Kali Linux overlay for bug bounty work: recon, web, AD, wireless, smart card and access tooling behind a GTK launcher.</p>
           <div class="meta"><span class="hot">Shell</span><span>Kali</span><span>GTK</span></div>
+        </a>
+        <a class="card" href="https://github.com/A-z-exe/SmartCardToolkit">
+          <h3>SmartCardToolkit</h3>
+          <p>PC/SC smart-card toolkit: Tkinter inspector/simulator for USB readers, a 1000+ card-model library (JCOP, MIFARE, SIM/eUICC, eID) and a spec-sheet generator for card orders.</p>
+          <div class="meta"><span class="hot">Python</span><span>PC/SC</span><span>Windows</span></div>
         </a>
         <a class="card" href="https://github.com/A-z-exe/BugBountyToolkit">
           <h3>BugBountyToolkit</h3>
@@ -426,6 +443,15 @@
           <p>Static inspection of Android app permission sets to spot over-permissioned builds.</p>
           <div class="meta"><span class="hot">Python</span><span>Android</span></div>
         </a>
+      </div>
+
+      <h3 class="cat">Desktop &amp; Privacy Utilities</h3>
+      <div class="grid">
+        <a class="card" href="https://a-z-exe.github.io/UnhideTool/">
+          <h3>Unhide Tool</h3>
+          <p>Portable Windows utility that reveals hidden files and folders on USB drives and disks without deleting or overwriting anything, with Persian, English and German UI.</p>
+          <div class="meta"><span class="hot">C#</span><span>WinForms</span><span>Windows</span></div>
+        </a>
         <a class="card" href="https://github.com/A-z-exe/temp-mail-generator">
           <h3>temp-mail-generator</h3>
           <p>Disposable mailbox helper for test sign-ups and lab environments, with code extraction.</p>
@@ -436,10 +462,28 @@
           <p>Offline key generation and address derivation, kept small so the cryptography can be read.</p>
           <div class="meta"><span class="hot">Python</span><span>Education</span></div>
         </a>
-        <a class="card" href="https://a-z-exe.github.io/UnhideTool/">
-          <h3>Unhide Tool</h3>
-          <p>Portable Windows utility that reveals hidden files and folders on USB drives and disks without deleting or overwriting anything, with Persian, English and German UI.</p>
-          <div class="meta"><span class="hot">C#</span><span>WinForms</span><span>Windows</span></div>
+      </div>
+
+      <h3 class="cat">Mobile Apps (Android / Kotlin)</h3>
+      <div class="grid">
+        <div class="card private">
+          <h3>fuseboxguide</h3>
+          <p>Private Android/Kotlin app: offline Persian RTL guide to heavy-vehicle fuse and relay boxes with graphical diagrams, vehicle picker and amp search.</p>
+          <div class="meta"><span class="hot">Kotlin</span><span>Android</span><span>Private</span></div>
+        </div>
+      </div>
+
+      <h3 class="cat">Web &amp; Profile</h3>
+      <div class="grid">
+        <a class="card" href="https://github.com/A-z-exe/a-z-exe.github.io">
+          <h3>a-z-exe.github.io</h3>
+          <p>This personal site and digital business card in English and Persian — static HTML, no trackers, no cookies.</p>
+          <div class="meta"><span class="hot">HTML</span><span>Static</span></div>
+        </a>
+        <a class="card" href="https://github.com/A-z-exe/A-z-exe">
+          <h3>A-z-exe</h3>
+          <p>The GitHub profile README with project overview, tech stack and contact links.</p>
+          <div class="meta"><span class="hot">Markdown</span><span>GitHub</span></div>
         </a>
       </div>
     </section>
@@ -484,7 +528,7 @@
       <h2 id="contact-h">Open an issue, start a conversation</h2>
       <a class="big" href="https://github.com/A-z-exe" rel="me">github.com/A-z-exe</a>
       <p>Bug reports, feature requests and pull requests are welcome on any repository. For anything security-related, report it privately through GitHub’s advisory form on the affected project.</p>
-      <p>Documentation for BBT OS lives at <a href="https://github.com/A-z-exe/bbt-os#readme">github.com/A-z-exe/bbt-os</a>.</p>
+      <p>Documentation for BBT OS lives at <a href="https://github.com/A-z-exe/bbt-os#readme">github.com/A-z-exe/bbt-os</a>. Telegram: <a href="https://t.me/A_Z_exe" rel="me" class="ltr">t.me/A_Z_exe</a></p>
     </section>
   </div>
 </main>

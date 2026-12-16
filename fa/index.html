@@ -61,7 +61,7 @@
       "address": { "@type": "PostalAddress", "addressCountry": "IR" },
       "sameAs": [
         "https://github.com/A-z-exe",
-        "https://t.me/A_z_exe",
+        "https://t.me/A_Z_exe",
         "https://instagram.com/A_Z_exe",
         "https://www.linkedin.com/in/amirhossein-zarei-7a401385"
       ]
@@ -228,6 +228,10 @@
   .card:hover { border-color: var(--accent); transform: translateY(-2px); }
   .card h3 { margin: 0; font-size: 1.02rem; font-family: var(--mono); direction: ltr; text-align: right; }
   .card h3::after { content: "\2196"; color: var(--muted); font-size: .85rem; margin-inline-start: 8px; }
+  .cat { font-family: var(--mono); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 28px 0 0; }
+  .card.private { border-style: dashed; }
+  .card.private:hover { border-color: var(--line); transform: none; }
+  .card.private h3::after { content: "\1F512"; }
   .card p { margin: 0; font-size: .92rem; color: var(--muted); line-height: 1.75; }
   .meta { margin-top: auto; padding-top: 10px; display: flex; gap: 10px; flex-wrap: wrap; font-size: 11.5px; color: var(--muted); direction: ltr; justify-content: flex-end; }
   .meta span { border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; }
@@ -343,23 +347,36 @@
     </section>
 
     <section id="projects" aria-labelledby="projects-h">
-      <p class="kicker">PROJECTS</p>
+      <p class="kicker">همهٔ مخزن‌ها</p>
       <h2 id="projects-h">پروژه‌ها</h2>
+      <p class="note">همهٔ ۱۳ مخزن، دسته‌بندی‌شده و با مهم‌ترین‌ها در ابتدا. 🔒 یعنی پروژهٔ خصوصی است — کد یا دمو در صورت درخواست.</p>
+
+      <h3 class="cat">VPN، امنیت و شبکه</h3>
       <div class="grid">
+        <a class="card" href="https://github.com/A-z-exe/SchnellVPN">
+          <h3>SchnellVPN</h3>
+          <p>کلاینت پرچم‌دار VPN روی Xray برای اندروید، ویندوز و لینوکس — Kotlin و Jetpack Compose در اندروید و Python/PySide6 در دسکتاپ، با VLESS، VMess، Trojan و Shadowsocks، اسپلیت‌تانلینگ، اتصال خودکار هر اپ، اشتراک هات‌اسپات و بررسی واقعی جریان داده.</p>
+          <div class="meta"><span class="hot">Kotlin</span><span>Jetpack Compose</span><span>Xray</span><span>Python</span></div>
+        </a>
+        <div class="card private">
+          <h3>itsentry — Sentinel</h3>
+          <p>پلتفرم امنیت سازمانی خصوصی: EDR + SIEM + Honeypot برای شبکه‌های کوچک و متوسط — ایجنت‌های پایتونی، بک‌اند FastAPI/PostgreSQL/Redis، داشبورد React (راست‌به‌چپ) و موتور هشدار تلگرام. کد یا دمو در صورت درخواست.</p>
+          <div class="meta"><span class="hot">Private</span><span>Python</span><span>FastAPI</span><span>React</span></div>
+        </div>
         <a class="card" href="https://github.com/A-z-exe/bbt-os">
           <h3>BBT OS</h3>
           <p>لایهٔ نصب‌شدنی روی Kali Linux برای باگ‌بانتی: ریکان، وب، اکتیو‌دایرکتوری، بی‌سیم، اسمارت‌کارت و ابزارهای دسترسی پشت یک لانچر GTK.</p>
           <div class="meta"><span class="hot">Shell</span><span>Kali</span><span>GTK</span></div>
         </a>
+        <a class="card" href="https://github.com/A-z-exe/SmartCardToolkit">
+          <h3>SmartCardToolkit</h3>
+          <p>جعبه‌ابزار اسمارت‌کارت PC/SC: بازرس/شبیه‌ساز Tkinter برای ریدرهای USB، کتابخانهٔ بیش از ۱۰۰۰ مدل کارت (JCOP، MIFARE، SIM/eUICC، eID) و تولید برگهٔ مشخصات برای سفارش کارت.</p>
+          <div class="meta"><span class="hot">Python</span><span>PC/SC</span><span>Windows</span></div>
+        </a>
         <a class="card" href="https://github.com/A-z-exe/BugBountyToolkit">
           <h3>BugBountyToolkit</h3>
           <p>جعبه‌ابزار پایتونی برای ریکان و بررسی آسیب‌پذیری، با قواعد محدودهٔ تست و خروجی گزارش.</p>
           <div class="meta"><span class="hot">Python</span><span>Recon</span></div>
-        </a>
-        <a class="card" href="https://github.com/A-z-exe/SchnellVPN">
-          <h3>SchnellVPN</h3>
-          <p>کلاینت VPN اندروید روی Xray، با پشتیبانی VLESS، VMess، Trojan و Shadowsocks.</p>
-          <div class="meta"><span class="hot">Kotlin</span><span>Xray</span><span>Android</span></div>
         </a>
         <a class="card" href="https://github.com/A-z-exe/dns-intel">
           <h3>dns-intel</h3>
@@ -371,6 +388,15 @@
           <p>بررسی ایستای مجوزهای اپلیکیشن اندروید برای یافتن بیلدهای با مجوز بیش از نیاز.</p>
           <div class="meta"><span class="hot">Python</span><span>Android</span></div>
         </a>
+      </div>
+
+      <h3 class="cat">ابزارهای دسکتاپ و حریم خصوصی</h3>
+      <div class="grid">
+        <a class="card" href="https://a-z-exe.github.io/UnhideTool/">
+          <h3>Unhide Tool</h3>
+          <p>ابزار قابل حمل ویندوز برای نمایان کردن فایل‌ها و پوشه‌های مخفی روی فلش و هارد، بدون حذف یا بازنویسی؛ رابط فارسی، انگلیسی و آلمانی.</p>
+          <div class="meta"><span class="hot">C#</span><span>WinForms</span><span>Windows</span></div>
+        </a>
         <a class="card" href="https://github.com/A-z-exe/temp-mail-generator">
           <h3>temp-mail-generator</h3>
           <p>ساخت صندوق پستی موقت برای تست ثبت‌نام و محیط آزمایشگاهی، همراه با استخراج کد تأیید.</p>
@@ -381,10 +407,28 @@
           <p>تولید کلید و استخراج آدرس به‌صورت آفلاین؛ کوچک نگه داشته شده تا رمزنگاری‌اش خواندنی بماند.</p>
           <div class="meta"><span class="hot">Python</span><span>Education</span></div>
         </a>
-        <a class="card" href="https://a-z-exe.github.io/UnhideTool/">
-          <h3>Unhide Tool</h3>
-          <p>ابزار قابل حمل ویندوز برای نمایان کردن فایل‌ها و پوشه‌های مخفی روی فلش و هارد، بدون حذف یا بازنویسی؛ رابط فارسی، انگلیسی و آلمانی.</p>
-          <div class="meta"><span class="hot">C#</span><span>WinForms</span><span>Windows</span></div>
+      </div>
+
+      <h3 class="cat">اپ‌های موبایل (اندروید / Kotlin)</h3>
+      <div class="grid">
+        <div class="card private">
+          <h3>fuseboxguide</h3>
+          <p>اپ خصوصی اندروید با Kotlin: راهنمای آفلاین فارسی و راست‌به‌چپ جعبهٔ فیوز و رلهٔ خودروهای سنگین با نمودار گرافیکی، انتخاب خودرو و جست‌وجوی آمپر.</p>
+          <div class="meta"><span class="hot">Kotlin</span><span>Android</span><span>Private</span></div>
+        </div>
+      </div>
+
+      <h3 class="cat">وب و پروفایل</h3>
+      <div class="grid">
+        <a class="card" href="https://github.com/A-z-exe/a-z-exe.github.io">
+          <h3>a-z-exe.github.io</h3>
+          <p>همین سایت شخصی و کارت ویزیت دیجیتال به انگلیسی و فارسی — HTML استاتیک، بدون ردیاب و کوکی.</p>
+          <div class="meta"><span class="hot">HTML</span><span>Static</span></div>
+        </a>
+        <a class="card" href="https://github.com/A-z-exe/A-z-exe">
+          <h3>A-z-exe</h3>
+          <p>README پروفایل گیت‌هاب با مرور پروژه‌ها، فناوری‌ها و راه‌های تماس.</p>
+          <div class="meta"><span class="hot">Markdown</span><span>GitHub</span></div>
         </a>
       </div>
     </section>
@@ -429,7 +473,7 @@
       <h2 id="contact-h">ارتباط و گزارش</h2>
       <a class="big" href="https://github.com/A-z-exe" rel="me">github.com/A-z-exe</a>
       <p>گزارش باگ، درخواست قابلیت و پول‌ریکوئست روی همهٔ مخزن‌ها خوش‌آمد است. برای مسائل امنیتی، از فرم مشاورهٔ گیت‌هاب روی همان پروژه به‌صورت خصوصی گزارش دهید.</p>
-      <p>مستندات BBT OS در <a href="https://github.com/A-z-exe/bbt-os#readme" hreflang="en">github.com/A-z-exe/bbt-os</a> است. تلگرام: <a href="https://t.me/A_z_exe" rel="me" class="ltr">t.me/A_z_exe</a></p>
+      <p>مستندات BBT OS در <a href="https://github.com/A-z-exe/bbt-os#readme" hreflang="en">github.com/A-z-exe/bbt-os</a> است. تلگرام: <a href="https://t.me/A_Z_exe" rel="me" class="ltr">t.me/A_Z_exe</a></p>
     </section>
   </div>
 </main>
