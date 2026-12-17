@@ -8,6 +8,7 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://a-z-exe.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fa-IR" href="https://a-z-exe.github.io/fa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://a-z-exe.github.io/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://a-z-exe.github.io/"/>
   </url>
   <url>
@@ -17,6 +18,17 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fa-IR" href="https://a-z-exe.github.io/fa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://a-z-exe.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://a-z-exe.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://a-z-exe.github.io/"/>
+  </url>
+  <url>
+    <loc>https://a-z-exe.github.io/de/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://a-z-exe.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://a-z-exe.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://a-z-exe.github.io/fa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://a-z-exe.github.io/"/>
   </url>
   <url>

@@ -1,11 +1,11 @@
 # a-z-exe.github.io
 
-Personal site of AmirHossein Zarei (A-z-exe), in English and Persian.
+Personal site of AmirHossein Zarei (A-z-exe), in English, Persian and German.
 
 - Static HTML, no build step, no external requests, no trackers.
-- `/` — English profile; `/fa/` — Persian profile; `/card.html` — printable 85 × 55 mm card.
-- `Person` + `WebSite` + `ProfilePage` JSON-LD, Open Graph and Twitter cards.
-- `hreflang` pairs (`en`, `fa-IR`, `x-default`) on both pages and in `sitemap.xml`.
+- `/` — English profile; `/fa/` — Persian profile; `/de/` — German profile (CV/portfolio for German employers); `/card.html` — printable 85 × 55 mm card.
+- `Person` + `WebSite` + `ProfilePage` JSON-LD (with `worksFor`: ART OF TODAY), Open Graph and Twitter cards.
+- `hreflang` triples (`en`, `fa-IR`, `de`, `x-default`) on all pages and in `sitemap.xml`.
 - Dark and light themes via `prefers-color-scheme`.
 
 ## Files
@@ -13,6 +13,7 @@ Personal site of AmirHossein Zarei (A-z-exe), in English and Persian.
 ```
 index.html              English profile
 fa/index.html           Persian profile (RTL)
+de/index.html           German profile
 card.html               digital + printable business card (noindex)
 portrait.jpg            stylized portrait used in the hero and schema
 og.jpg                  1200 × 630 share image
@@ -43,7 +44,7 @@ Done in this repo:
 1. Unique titles and descriptions per page, canonical URLs, `hreflang` pairs.
 2. `Person` schema with name variants (`Amirhossein Zarei`, `Amir Hossein Zarei`, `امیرحسین زارعی`) and `sameAs` profiles.
 3. Persian page carries the name in an `<h1>` and throughout the copy.
-4. `sitemap.xml` lists both pages with language alternates; `robots.txt` points to it.
+4. `sitemap.xml` lists all pages with language alternates; `robots.txt` points to it.
 
 Manual, once:
 
